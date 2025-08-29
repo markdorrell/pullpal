@@ -1,0 +1,8 @@
+{
+    "BRAND_NAME": "🧠 PullPal Analysis",
+    "ACKOWLEDGE_REVIEW_REQUEST_MESSAGE": "New Pull Request Detected\n> Running analysis magic, please give me a moment ✨",
+    "RATE_LIMIT_EXCEEDED_MESSAGE": "Looks like we've hit my rate limit, I'm unable to analyze this Pull Request at the moment. Don't worry, I'll be back in a bit!",
+    "DIFF_TOO_LARGE_MESSAGE": "Looks like this Pull Request is a little too large for me to analyze. Skipping this PR!",
+    "GENERIC_ERROR_MESSAGE": "Looks like something went wrong, I'm unable to analyze this Pull Request at the moment. Don't worry, I've notified @markdorrell, they'll get it sorted!",
+    "NO_FILES_ERROR": "This Pull Request either has no files to review or all files are not supported for review."
+}

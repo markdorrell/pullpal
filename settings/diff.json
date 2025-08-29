@@ -1,0 +1,32 @@
+{
+    "exclusions": {
+        "files": [
+            "pnpm-lock.yaml",
+            "package-lock.json",
+            "docker-compose.yml",
+            "go.mod",
+            "go.sum"
+        ],
+        "extensions": [
+            ".lock",
+            ".test.js",
+            ".test.ts",
+            ".log",
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".gif",
+            ".svg",
+            ".ico",
+            ".eot",
+            ".ttf",
+            ".woff",
+            ".woff2",
+            ".otf",
+            ".drawio",
+            ".md",
+            ".xcodeproj",
+            ".xcworkspace"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "development": {
+        "users": [
+            "demo-user-1",
+            "demo-user-2"
+        ]
+    },
+    "production": {
+        "users": [
+            "*"
+        ]
+    },
+    "staging": {
+        "users": [
+            "contributor-1",
+            "contributor-2",
+            "admin-user"
+        ]
+    }
+}

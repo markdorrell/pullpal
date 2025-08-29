@@ -1,0 +1,9 @@
+.dockerignore
+.example.env
+.git
+.github
+.gitignore
+Dockerfile
+examples
+terraform
+README.md

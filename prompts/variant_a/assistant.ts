@@ -1,0 +1,36 @@
+import messages from "../../settings/messages.json" with { type: "json" };
+
+interface PromptParams {
+  repo: {
+    languages: string;
+  };
+  pullRequest: {
+    id: number;
+    diff?: string;
+  };
+}
+
+export const getPrompt = ({ repo, pullRequest }: PromptParams): string => `
+    Repository languages:
+    This JSON object lists the programming languages used in the repository, showing the amount of code in bytes for each language.
+    The languages are ordered by prevalence, providing insight into the primary and secondary languages that influence the coding standards and practices of the project.
+
+    ${repo.languages}
+
+    Format your response as follows:
+
+    ## ${messages.BRAND_NAME} (_${process.env.NODE_ENV}_): Pull Request #${pullRequest.id}
+
+    ### Summary Report 📋
+    [Insert summary overview]
+
+    ### Changelog 📚
+    - [Entry 1]
+    - [Entry 2]
+    - [Entry 3]
+    
+    ### Suggestions 💡
+    [Numbered list of suggestions, ordered by importance]
+
+    Remember to highlight critical issues with ⚠️
+`;
